@@ -4,6 +4,4 @@ Building distributed microservices and applied AI pipelines. My focus is on stri
 
 ## 🛠 Development Approach
 
-> `build > break > fix > document > push`
-
 Prioritizing a documentation-first, hands-on approach. Focused on writing self-explanatory code, structuring repositories for seamless async onboarding, and managing independent technical workflows.
