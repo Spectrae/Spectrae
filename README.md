@@ -1,7 +1,3 @@
 # Full-Stack & AI Engineer (Backend Focus)
 
-Building distributed microservices and applied AI pipelines. My focus is on strict type safety, asynchronous communication, and self-correcting agentic workflows. Working from a minimal Debian setup, I prioritize clear technical writing and taking systems from whiteboard design to cloud deployment.
-
-## 🛠 Development Approach
-
-Prioritizing a documentation-first, hands-on approach. Focused on writing self-explanatory code, structuring repositories for seamless async onboarding, and managing independent technical workflows.
+Backend-heavy full-stack and applied AI engineer building distributed microservices, asynchronous pipelines, and self-correcting agentic workflows with TypeScript, Node.js, PostgreSQL, and Python/FastAPI. Focused on strict type safety, resilient queue and streaming architectures, empirical evaluation, and taking systems from whiteboard design to cloud deployment on a lightweight Debian setup. I prioritize clear technical writing, self-explanatory code, structured repositories for async onboarding, and owning work end-to-end across remote engineering teams.
