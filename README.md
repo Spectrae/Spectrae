@@ -1,9 +1,7 @@
 # Full-Stack & AI Engineer
 
-Backend-heavy full-stack and applied AI engineer building polyglot microservices (Node.js/TypeScript gateway + Python/FastAPI AI services), hybrid RAG pipelines (pgvector + BM25/RRF), MCP integrations, and HITL LangGraph agentic workflows. Focused on strict compile- and runtime type safety (Zod/Pydantic), BullMQ queues, SSE/WebSocket streaming, 50-case CI evals, OpenTelemetry/Arize Phoenix tracing, and load-tested cloud deployments on a lean Debian 13 (8GB RAM) setup.
+Backend-heavy full-stack and applied AI engineer building polyglot microservices, hybrid RAG (pgvector + BM25/RRF), and HITL LangGraph/MCP workflows with TypeScript, Node.js, PostgreSQL, and Python/FastAPI. Focused on strict Zod/Pydantic type safety, BullMQ queues, SSE/WebSocket streaming, 50-case CI evals, OpenTelemetry/Phoenix tracing, and cloud deployments—paired with clear docs and end-to-end ownership across remote teams. 
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,nodejs,py,react,nextjs,redis,pytorch,docker,nginx,github,linux&perline=11" alt="Tech Stack" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,fastapi,react,nextjs,postgres,redis,pytorch,docker,nginx&perline=10" alt="TypeScript, Node.js, FastAPI, React, Next.js, PostgreSQL, Redis, PyTorch, Docker, Nginx" />
 </p>
